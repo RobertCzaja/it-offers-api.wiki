@@ -14,3 +14,4 @@ Links:
 * [Reddit](https://www.reddit.com/r/aws/comments/1d6i4z5/learning_aws_in_a_cost_effective_way/)
 * [How to Monitor Your AWS Billing and Get Alerts Using CloudWatch and SNS 🚨](https://ajitfawade.medium.com/how-to-monitor-your-aws-billing-and-get-alerts-using-cloudwatch-and-sns-2ac531042567) 
 * [AWS Free Tier Limits](https://www.sourcefuse.com/resources/blog/aws-free-tier-limits/)
+* [Tracking AWS Free Tier costs](https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/tracking-free-tier-usage.html)
