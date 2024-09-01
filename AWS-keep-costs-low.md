@@ -8,7 +8,8 @@
    * AWS Free Usage Tier are enough to host and run a website for a year, with enough left over for additional experimentation
    * The AWS free usage tier expires 12 months from the date you sign up
    * The AWS free usage tier is available to new AWS accounts created on or after October 21, 2010.
-   * When free time is over: Use  [AWS Budgets](https://aws.amazon.com/aws-cost-management/aws-budgets/) to create custom cost and usage budgets that notify you when you exceed (or are about to exceed) your budgeted amount    
+   * When free time is over: Use  [AWS Budgets](https://aws.amazon.com/aws-cost-management/aws-budgets/) to create custom cost and usage budgets that notify you when you exceed (or are about to exceed) your budgeted amount   
+   * **Billing and Cost Management -> Bills** 
 
 Links:
 * [Reddit](https://www.reddit.com/r/aws/comments/1d6i4z5/learning_aws_in_a_cost_effective_way/)
