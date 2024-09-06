@@ -11,6 +11,11 @@
    * When free time is over: Use  [AWS Budgets](https://aws.amazon.com/aws-cost-management/aws-budgets/) to create custom cost and usage budgets that notify you when you exceed (or are about to exceed) your budgeted amount   
    * **Billing and Cost Management -> Bills** 
 
+
+How to reduce that:
+<img width="530" alt="Zrzut ekranu 2024-09-6 o 07 27 28" src="https://github.com/user-attachments/assets/59cb65e8-3c57-447f-a7c3-cb0caea7afcf">
+
+
 Links:
 * [Reddit](https://www.reddit.com/r/aws/comments/1d6i4z5/learning_aws_in_a_cost_effective_way/)
 * [How to Monitor Your AWS Billing and Get Alerts Using CloudWatch and SNS 🚨](https://ajitfawade.medium.com/how-to-monitor-your-aws-billing-and-get-alerts-using-cloudwatch-and-sns-2ac531042567) 
