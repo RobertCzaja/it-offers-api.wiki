@@ -23,3 +23,31 @@ public class DeprecatedSalary {
 }
 
 ```
+# EmbeddableId
+
+```
+@Data
+@Embeddable
+@NoArgsConstructor(access = AccessLevel.PUBLIC, force = true)
+@RequiredArgsConstructor
+public class SalaryId {
+    private final UUID offerId;
+    private final String currency;
+}
+```
+
+```
+@Entity
+@NoArgsConstructor(access = AccessLevel.PROTECTED, force = true)
+@RequiredArgsConstructor
+public class Salary {
+    @EmbeddedId
+    private final SalaryId id;
+    @Embedded
+    private final SalaryAmount amount;
+    private final String employmentType;
+    private final Boolean isOriginal;
+}
+
+```
+
