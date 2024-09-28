@@ -1,5 +1,5 @@
 # Persistence Mapping 
-* `orphanRemoval` - (_orphan_ - _sierota_) it's **NOT** correlated with `ON DELETE CASCADE`. It's ORM specific thing. When child entity has no longer referenced with parent entity - it's removed/ 
+* `orphanRemoval` - (_orphan_ - _sierota_) it's **NOT** correlated with `ON DELETE CASCADE`. It's ORM specific thing. When child entity is no longer referenced with parent entity - it's removed. 
 
 
 # Embedded objects
