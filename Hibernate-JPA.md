@@ -4,7 +4,7 @@
 
 
 # [Cascade Persistence](https://stackoverflow.com/questions/3927091/save-child-objects-automatically-using-jpa-hibernate)
-`@OneToMany(cascade = CascadeType.PERSIST)`
+`@OneToMany(cascade = CascadeType.PERSIST)` works but you can also use `CascadeType.ALL`.
 
 # Embedded
 ### Embedded objects
