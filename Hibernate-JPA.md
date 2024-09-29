@@ -3,6 +3,8 @@
 * `mappedBy`- _MappedBy signals hibernate that the key for the relationship is on the other side. This means that although you link 2 tables together, only 1 of those tables has a foreign key constraint to the other one. MappedBy allows you to still link from the table not containing the constraint to the other table._
 
 
+# [Cascade Persistence](https://stackoverflow.com/questions/3927091/save-child-objects-automatically-using-jpa-hibernate)
+`@OneToMany(cascade = CascadeType.PERSIST)`
 
 # Embedded objects
 
