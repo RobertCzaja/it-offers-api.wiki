@@ -6,7 +6,8 @@
 # [Cascade Persistence](https://stackoverflow.com/questions/3927091/save-child-objects-automatically-using-jpa-hibernate)
 `@OneToMany(cascade = CascadeType.PERSIST)`
 
-# Embedded objects
+# Embedded
+### Embedded objects
 
 ```    
 @Embedded
@@ -31,7 +32,7 @@ public class DeprecatedSalary {
 }
 
 ```
-# EmbeddableId
+### Embeddable Id
 
 ```
 @Data
