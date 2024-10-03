@@ -59,4 +59,8 @@ public class Salary {
 }
 
 ```
+# Criteria Query
+
+* [2024-10-03 19:17] [vincentbogousslavsky.com](https://vincentbogousslavsky.com/post/criteria-query-join-with-embbeded-id-java-jpa-hibernate)
+
 
