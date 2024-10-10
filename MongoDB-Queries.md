@@ -2,8 +2,8 @@
 
 ### And operator
 `{ $and: [ { "offer.experienceLevel": "mid", "offer.workplaceType": "hybrid" } ] }`
-#### By data
-`{ $and: [ { "offer.publishedAt": "2024-07-27T15:00:38.890"} ] }`
+#### By date
+`{ $and: [ { "offer.publishedAt": "2024-07-27T15:00:38.890Z"} ] }`
 
 
 ## Links
