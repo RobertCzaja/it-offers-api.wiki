@@ -1,4 +1,4 @@
-```
+```java
 import com.fasterxml.jackson.databind.ObjectMapper;
 
 public class JsonToObjectExample {
@@ -41,7 +41,7 @@ class Person {
 }
 ```
 
-```
+```java
 import com.google.gson.Gson;
 
 public class JsonToObjectExample {
