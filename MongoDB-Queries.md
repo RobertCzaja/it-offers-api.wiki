@@ -1,3 +1,8 @@
+All distinct values of a specific key (mongosh):
+```
+db.noFluffJobsRawListOffer.distinct("offer.seniority")
+```
+
 `{"offer.experienceLevel": "mid"}`
 
 ### And operator
