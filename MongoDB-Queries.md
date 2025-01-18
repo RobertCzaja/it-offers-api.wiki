@@ -1,3 +1,8 @@
+Compass - find by `_id`: 
+```json
+{_id: ObjectId('678bb8e698dc3e75a4e38a93')}
+```
+
 All distinct values of a specific key (mongosh):
 ```
 db.noFluffJobsRawListOffer.distinct("offer.seniority")
