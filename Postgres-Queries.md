@@ -18,6 +18,14 @@ order by o.created_at desc
 ```
 
 ```sql
+SELECT name, COUNT(*) AS occurrences
+FROM category
+GROUP BY name
+HAVING COUNT(*) > 1;
+```
+---
+
+```sql
 select * from company where id in (
 'ec107532-7e1a-4e4a-b79f-ba44077f7a2d'
 '84b7474b-499a-43e5-aea7-fe176d453a6e'
