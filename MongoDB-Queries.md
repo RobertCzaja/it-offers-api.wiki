@@ -1,3 +1,8 @@
+MongoShell details:
+```
+db["noFluffJobsRawDetailsOffer"].find({offerId: BinData(3, "KEqTD6a54ukJUtI6+IdXpA==")})
+```
+
 Compass - find by `_id`: 
 ```json
 {_id: ObjectId('678bb8e698dc3e75a4e38a93')}
