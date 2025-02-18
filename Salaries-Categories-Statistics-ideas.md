@@ -25,7 +25,9 @@ order by s.amount_to desc
 
 Volt's offers
 ```sql
+
 select
+    ori.provider,
     o.created_at,
     o.technology,
     o.title,
@@ -37,7 +39,8 @@ from company c
 join offer o on o.company_id = c.id
 left join offer_salary os on o.id = os.offer_id
 left join salary s on s.id = os.salary_id
-where c.name ilike 'volt'
-group by o.created_at,o.title, s.amount_to, s.amount_from, s.currency, o.technology,s.employment_type,c.name,c.city
+left join origin ori on ori.id = o.origin_id
+where c.name ilike '%volt%'
+group by o.created_at,o.title, s.amount_to, s.amount_from, s.currency, o.technology,s.employment_type,c.name,c.city, ori.provider
 order by o.created_at asc
 ```
