@@ -22,3 +22,22 @@ where s.currency = 'PLN' and o.technology = 'php'
 group by o.title, s.amount_to, s.amount_from, s.currency, o.technology,s.employment_type,cmp.name,cmp.city, ori.provider
 order by s.amount_to desc
 ```
+
+Volt's offers
+```sql
+select
+    o.created_at,
+    o.technology,
+    o.title,
+    concat(s.amount_from,' - ',s.amount_to,' ',s.currency, ' (',s.employment_type ,')'),
+    string_agg(c.name, ', ') categories,
+    c.name as companyName,
+    c.city
+from company c
+join offer o on o.company_id = c.id
+left join offer_salary os on o.id = os.offer_id
+left join salary s on s.id = os.salary_id
+where c.name ilike 'volt'
+group by o.created_at,o.title, s.amount_to, s.amount_from, s.currency, o.technology,s.employment_type,c.name,c.city
+order by o.created_at asc
+```
